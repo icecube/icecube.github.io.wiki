@@ -4,4 +4,5 @@ Welcome.  These pages are intended to help new members to IceCube get started wi
 
 As always, if anything is unclear, talk to us on IceCube [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack) (#software).
 
+[[GitGuide:GitHub-in-IceCube]]
 
