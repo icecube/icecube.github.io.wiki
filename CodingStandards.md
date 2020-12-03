@@ -2,6 +2,7 @@
 We have style guidelines for both Python and C code. These are intended to keep code readable and avoid jarring transitions before code written by different people. These are summarized below. In general, the guiding principle is to make new code look like existing code. If you run into a file that obviously violates these style guidelines, please (a) hit the author with a stick and (b) do not change the style yourself. When adding to files that conform to some consistent, but different, style, prefer the style of the existing code to these guidelines unless you are replacing more than 50% of the file.
 
 ## C++
+The [IceCube C++ coding standards](https://docs.icecube.aq/combo/trunk/general/code_standards.html) should be followed when writing C++ code for IceCube.
 
 ## Python
 For python we will be following [PEP8](https://www.python.org/dev/peps/pep-0008/) (the style guide for the python standard library). PEP8 is a fairly significant document, so I will summarize the important points. Nonetheless, it is a generally good idea to read at least the section on [readability](https://www.python.org/dev/peps/pep-0008/#a-foolish-consistency-is-the-hobgoblin-of-little-minds). These are what we consider the most important points of PEP8:
