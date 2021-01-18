@@ -1,11 +1,11 @@
 # GitHub in IceCube
-[Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older (Subversion system)[https://code.icecube.wisc.edu/projects/icecube] to Git based workflows for IceCube software development over the past few years.  As of late 2020, development of Icetray, via the [Combo repository](https://github.com/icecube/IceTrayCombo) is moving to Github.
+[Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older (Subversion system)[https://code.icecube.wisc.edu/projects/icecube] to Git based workflows for IceCube software development over the past few years.  As of early 2021, development of Icetray, via the [Combo repository](https://github.com/icecube/IceTrayCombo) is moving to Github.
 
 In order to see IceCube private repositories on Github, clone software, make and commit changes, a GitHub account, as well as membership in the right Github organizations is required. This page will help you get your account established, and guide you through starting with with GitHub.  
 
 **Note**:  even for GitHub experts, this page lays out account setup requirements and development workflow guidelines.  
 
-**Status**:  As of Nov 2020, this transition is still much in progress, and primary development of combo is still in Subversion.  We  will be updating this spacce as we make progress to GitHub.  If you have any questions, ask the group in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack).
+**Status**:  As of Jan 2021, this transition is in progress, and primary development of combo is still in Subversion.  We  will be updating this spacce as we make progress to GitHub.  If you have any questions, ask the group in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack).
 
 ## About GitHub in IceCube
 IceCube has several active organizations on GitHub.  Two in particular are most active:
@@ -80,7 +80,7 @@ Please ensure:
 
 ### Developing in GitHub - Using Branches and PRs
 
-#### When to make a branch
+#### When you should make a branch
 You should do your work in a branch, and later request review, if any of the following are true:
 
 - You expect the work in the branch to take a while to complete (days) and may want history of your changes during your work in progress
@@ -91,7 +91,7 @@ You should do your work in a branch, and later request review, if any of the fol
 
 If you are not sure if what you are doing should be in a branch or reviewed, err on the side of caution and put it in a branch and ask for review.
 
-#### When not to make a branch
+#### When you should not make a branch
 Branches are not recommended if any of the following are true:
 - What you are doing is trivial and will not change behavior that anyone else may be relying upon (fixing typos, small and quick bug fixes)
 - You do not intend to merge what you are doing into the main branch soon (within weeks)
@@ -106,7 +106,7 @@ When working with branches in development, be sure to:
 Pick a descriptive name and then:
 >        git checkout -b mynewbranchname
 
-Now you are on your branch named mynewbranchname. The name of the branch should be descriptive and brief. If only you are working on the branch, prefixing it with your GitHub ID is usually a good idea ("nwhitehorn/recofixes" for example).  If you're fixing an existing issue, include the issue number in the branch name as well.
+Now you are on your branch named mynewbranchname. The name of the branch should be descriptive, unique, and brief. If only you are working on the branch, prefixing it with your GitHub ID is usually a good idea ("nwhitehorn/recofixes" for example).  If you're fixing an existing issue, include the issue number in the branch name as well.
 
 You can go switch back to the master branch (and forth, by changing 'master' to your branch name) like this:
 >        git checkout master
@@ -155,7 +155,7 @@ When reviewing a PR to merge into the main line of development (master), please 
 - Does the code follow our code style guidelines (ADD LINK)
 
 ## Git and GitHub gotchas to avoid
-TBC
+While we are early in the transition to Git and GitHub, we'll undoubtedly find issues and conflicts that we have not thought of before we started.  We'll continue to update this section as new things come up with guidance on how best to avoid them.  If you're seeing strange behavior, bring it up in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack)
 
 ## Help! git lost its mind!
 Feel free to ask in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack) for help. If all else fails, ``rm -rf`` on your repository clone (or move it aside) and a re-clone.  This is not a sign of cowardice, it teaches _git_ who's boss.
