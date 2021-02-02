@@ -1,5 +1,5 @@
 # GitHub in IceCube
-[Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older (Subversion system)[https://code.icecube.wisc.edu/projects/icecube] to Git based workflows for IceCube software development over the past few years.  As of early 2021, development of Icetray, via the [Combo repository](https://github.com/icecube/IceTrayCombo) is moving to Github.
+[Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older [Subversion system](https://code.icecube.wisc.edu/projects/icecube) to Git based workflows for IceCube software development over the past few years.  As of early 2021, development of Icetray, via the [Combo repository](https://github.com/icecube/IceTrayCombo) is moving to Github.
 
 In order to see IceCube private repositories on Github, clone software, make and commit changes, a GitHub account, as well as membership in the right Github organizations is required. This page will help you get your account established, and guide you through starting with with GitHub.  
 
