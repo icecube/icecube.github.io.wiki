@@ -45,7 +45,7 @@ We have a few requirements that users need to be aware of **before** committing 
 
    * **Please make sure the email you use is both valid and associated with your GitHub account!**
         * You do not have to use your @icecube.wisc.edu email, so long as you use one associated with your GitHub account.
-3.  We **strongly** recommend you use [2-Factor Authentication for your GitHub account](https://github.com/settings/security).  
+3.  We **strongly** recommend you use [2-Factor Authentication for your GitHub account](https://github.com/settings/security), and will be required in the future.
     * Additionally, [SSH keys](https://github.com/settings/keys) can be added to allow easy access to GitHub repositories on the command line
 
 **Congratulations!** You're now ready to join IceCube organizations (see above) and checkout, develop and/or commit code.
