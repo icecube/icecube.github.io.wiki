@@ -1,5 +1,5 @@
 # GitHub in IceCube
-[Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older [Subversion system](https://code.icecube.wisc.edu/projects/icecube) to Git based workflows for IceCube software development over the past few years.  As of early 2021, development of Icetray, via the [Combo repository](https://github.com/icecube/IceTrayCombo) is moving to Github.
+[Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older [Subversion system](https://code.icecube.wisc.edu/projects/icecube) to Git based workflows for IceCube software development over the past few years.  As of early 2021, development of Icetray, via the [Combo repository](https://github.com/icecube/icetray) is moving to Github.
 
 In order to see IceCube private repositories on Github, clone software, make and commit changes, a GitHub account, as well as membership in the right Github organizations is required. This page will help you get your account established, and guide you through starting with with GitHub.  
 
@@ -52,7 +52,7 @@ We have a few requirements that users need to be aware of **before** committing 
 
 ### Checking out Combo
 * To initially check out the repository:
->         git clone https://user@github.com/icecube/IceTrayCombo.git
+>         git clone https://user@github.com/icecube/icetray.git
 
 * To update your checkout:
 >         git pull --rebase
@@ -139,7 +139,7 @@ GitHub supports many operations through SVN, as well. Their SVN support has a si
 - the bridge is quite slow
     
 To initially check out the repository:
->        svn co https://user@github.com/icecube/IceTrayCombo/trunk
+>        svn co https://user@github.com/icecube/icetray/trunk
 To update your checkout:
 >        svn up
 To send your changes back:
