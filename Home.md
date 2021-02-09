@@ -10,6 +10,7 @@ As always, if anything is unclear, talk to us on IceCube [Slack](https://wiki.ic
 
 # IceCube Repositories
 ## Core tools
+* https://github.com/icecube/icetray - IceCube Icetray Combo software
 ## Reconstruction tools
 ## Analysis scripts and projects
 ## Data processing tools
