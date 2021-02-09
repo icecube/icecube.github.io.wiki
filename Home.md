@@ -7,3 +7,10 @@ Welcome.  These pages are intended to help new members to IceCube get started wi
 * [[DeveloperPolicy]] - Guidelines for becoming an active developer of core IceCube software, such as IceTray Combo.
 
 As always, if anything is unclear, talk to us on IceCube [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack) (#software).
+
+# IceCube Repositories
+## Core tools
+## Reconstruction tools
+## Analysis scripts and projects
+## Data processing tools
+## VMs, support tools, etc
