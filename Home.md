@@ -11,7 +11,27 @@ As always, if anything is unclear, talk to us on IceCube [Slack](https://wiki.ic
 # IceCube Repositories
 ## Core tools
 * https://github.com/icecube/icetray - IceCube Icetray Combo software (Private)
+## Flux Models
+* https://github.com/icecube/FIRESONG
+* https://github.com/icecube/charon
+* https://github.com/icecube/nuflux
+## Particle Simulation
+* https://github.com/icecube/TauRunner
+* https://github.com/icecube/LeptonInjector
+* https://github.com/icecube/LeptonWeighter
 ## Reconstruction tools
+* https://github.com/icecube/ic3-labels
+* https://github.com/icecube/ic3-data
+* https://github.com/icecube/TFScripts
+* https://github.com/icecube/dnn_reco
+* https://github.com/icecube/retro
 ## Analysis scripts and projects
+* https://github.com/icecube/angular_acceptance
+* https://github.com/icecube/skymap_scanner
+* https://github.com/icecube/pisa
+* https://github.com/icecube/PhysTools
+* https://github.com/icecube/flarestack
+* https://github.com/icecube/Golem
+* https://github.com/icecube/kde
 ## Data processing tools
 ## VMs, support tools, etc
