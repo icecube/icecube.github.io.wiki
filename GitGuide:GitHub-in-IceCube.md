@@ -70,6 +70,7 @@ If your changes collide with others and the push is rejected, pull (with rebase!
 When developing software in IceCube Combo, please use the following guidelines when committing changes, improvements and bug fixes.  This workflow is also recommended for use in other repositories within IceCube.
 
 Please ensure: 
+0. You're preferring PRs to direct commits.  Commit when you're sure it's appropriate.
 1. You *must* use your real name and real email in commits. Take especial care when using shared login accounts that the author is properly set to be actually you.
 2. Do *not* commit any data files (or files of any kind larger than ~ 100 KB).
 3. Remember to rebase when pulling (GitHub will reject pushes if you don't).
