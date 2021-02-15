@@ -4,7 +4,7 @@ Welcome.  These pages are intended to help new members to IceCube get started wi
 
 * [[GitGuide:GitHub-in-IceCube]] - A guide for getting started with GitHub in IceCube, setting up your GitHub account and workflow, how to checkout code.
 * [[CodingStandards]] - Coding standards and guidelines (C++ and Python) for use in IceCube software development.
-* [[DeveloperPolicy]] - Guidelines for becoming an active developer of core IceCube software, such as IceTray Combo.
+* [[DeveloperPolicy]] - Guidelines for becoming an active developer of core IceCube software, such as IceTray.
 
 As always, if anything is unclear, talk to us on IceCube [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack) (#software).
 
