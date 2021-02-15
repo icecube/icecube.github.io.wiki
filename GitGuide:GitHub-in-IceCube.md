@@ -70,14 +70,14 @@ If your changes collide with others and the push is rejected, pull (with rebase!
 When developing software in IceCube Combo, please use the following guidelines when committing changes, improvements and bug fixes.  This workflow is also recommended for use in other repositories within IceCube.
 
 Please ensure: 
-0. You're preferring PRs to direct commits.  Commit when you're sure it's appropriate.
-1. You *must* use your real name and real email in commits. Take especial care when using shared login accounts that the author is properly set to be actually you.
-2. Do *not* commit any data files (or files of any kind larger than ~ 100 KB).
-3. Remember to rebase when pulling (GitHub will reject pushes if you don't).
-4. Read your diffs before committing; make sure each commit is what you want (only the files you meant to change, no extraneous whitespace changes, etc.).
-5. Check logs after commit and before pushing: make sure the author information (Name and email) is properly set and that you are about to push what you think you are pushing.
-6. Make sure each commit is a discrete unit, that the metaproject builds after every commit, and that the log message is informative (tell everyone what *and* why you've made this change).
-7. When in doubt, make a branch and submit a PR.
+1. You're preferring PRs to direct commits.  Commit when you're sure it's appropriate.
+2. You *must* use your real name and real email in commits. Take especial care when using shared login accounts that the author is properly set to be actually you.
+3. Do *not* commit any data files (or files of any kind larger than ~ 100 KB).
+4. Remember to rebase when pulling (GitHub will reject pushes if you don't).
+5. Read your diffs before committing; make sure each commit is what you want (only the files you meant to change, no extraneous whitespace changes, etc.).
+6. Check logs after commit and before pushing: make sure the author information (Name and email) is properly set and that you are about to push what you think you are pushing.
+7. Make sure each commit is a discrete unit, that the metaproject builds after every commit, and that the log message is informative (tell everyone what *and* why you've made this change).
+8. When in doubt, make a branch and submit a PR.
 
 ### Developing in GitHub - Using Branches and PRs
 
