@@ -5,7 +5,7 @@ In order to see IceCube private repositories on Github, clone software, make and
 
 **Note**:  even for GitHub experts, this page lays out account setup requirements and development workflow guidelines.  
 
-**Status**:  As of Jan 2021, this transition is in progress, and primary development of combo is still in Subversion.  We  will be updating this spacce as we make progress to GitHub.  If you have any questions, ask the group in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack).
+**Status**:  As of Feb 2021, this transition is complete for icecube/icetray, and primary development of combo is now in GitHub.  If you have any questions, ask the group in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack).
 
 ## About GitHub in IceCube
 IceCube has several active organizations on GitHub.  Two in particular are most active:
@@ -70,7 +70,7 @@ If your changes collide with others and the push is rejected, pull (with rebase!
 When developing software in IceCube Combo, please use the following guidelines when committing changes, improvements and bug fixes.  This workflow is also recommended for use in other repositories within IceCube.
 
 Please ensure: 
-1. You're preferring PRs to direct commits.  Commit when you're sure it's appropriate.
+1. You're preferring PRs to direct commits.  Commit direct yo main only when you're sure it's appropriate.
 2. You *must* use your real name and real email in commits. Take especial care when using shared login accounts that the author is properly set to be actually you.
 3. Do *not* commit any data files (or files of any kind larger than ~ 100 KB).
 4. Remember to rebase when pulling (GitHub will reject pushes if you don't).
