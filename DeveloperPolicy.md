@@ -74,8 +74,10 @@ Included in the core projects are the core framework (and support projects), sim
 * spline-reco
 * STTools
 * tensor-of-inertia
+* pybdt    
 
 ### Filtering (Lead: Blaufuss)
+
 * filterscripts
 * dst
 * filter-tools
@@ -132,4 +134,4 @@ The following projects have a relaxed default policy of "OK to commit, but submi
 
 ### Science Support
 * ml_suite
-* pybdt    
+
