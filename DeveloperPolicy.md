@@ -30,7 +30,102 @@ Included in the core projects are the core framework (and support projects), sim
 * BadDomList
 
 ### Simulation (Lead: Juan Carlos Diaz-Velez)
+* clsim
+* cmc
+* corsika-reader
+* DOMLauncher
+* earthmodel-service
+* ice-models
+* LeptonInjector
+* MuonGun
+* neutrino-generator
+* ppc
+* PROPOSAL
+* polyplopia
+* simclasses
+* simprod-scripts
+* sim-services
+* trigger-sim
+* vuvuzela
+* weighting
 
 ### Reconstruction (Lead: Kevin Meagher)
+* bayesian-priors
+* CoincSuite
+* HiveSplitter
+* IceHive
+* gulliver
+* gulliver-bootstrap
+* gulliver-modules
+* dipolefit
+* CommonVariables
+* double-muon
+* ipdf
+* rpdf
+* lilliput
+* linefit
+* millipede
+* finiteReco
+* mue
+* photonics-service
+* photospline
+* recclasses
+* spline-reco
+* STTools
+* tensor-of-inertia
 
 ### Filtering (Lead: Blaufuss)
+* filterscripts
+* dst
+* filter-tools
+* full_event_followup
+* trigger-splitter
+* VHESelfVeto
+
+### Oscillations (Tech Lead: Eller)
+* DeepCore_Filter
+* NoiseEngine
+* static-twc
+
+### NuSources (Tech Lead: Michael Larson and Hans Niederhausen)
+* astro
+* cramer-rao
+* level3-filter-muon
+* StartingTrackVeto
+* paraboloid
+
+### BSM (Tech Lead: Carlos Arguelles)
+* monopole-generator
+* KalmanFilter
+* SLOPtools
+* wimpsim-reader
+
+### Cosmic Ray (Tech Lead: Katherine Rawlins)
+* coinc-twc
+* core-removal
+* ddddr
+* g4-tankresponse
+* icetop_Level3_scripts
+* shield
+* smallshower-filter
+* stochastics
+* topsimulator
+* topeventcleaning
+* toprec
+* tpx
+* vemcal
+
+### Diffuse (Tech Lead: Max Meier)
+* CascadeVariables
+* clast
+* cscd-llh
+* level3-filter-cascade
+* fill-ratio
+* ophelia
+* portia
+* truncated_energy
+* TopologicalSplitter
+
+### Science Support
+* ml_suite
+* pybdt    
