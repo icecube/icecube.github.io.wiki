@@ -83,6 +83,13 @@ Included in the core projects are the core framework (and support projects), sim
 * trigger-splitter
 * VHESelfVeto
 
+### NuSources (Tech Lead: Michael Larson and Hans Niederhausen)
+* astro
+* cramer-rao
+* level3-filter-muon
+* StartingTrackVeto
+* paraboloid
+
 ## Relaxed Policy
 The following projects have a relaxed default policy of "OK to commit, but submit a PR when in doubt."  Technical Working Group leads are also free to set their own guidelines and policies tailored to their group, and should be noted below in their respective sections.
 
@@ -90,13 +97,6 @@ The following projects have a relaxed default policy of "OK to commit, but submi
 * DeepCore_Filter
 * NoiseEngine
 * static-twc
-
-### NuSources (Tech Lead: Michael Larson and Hans Niederhausen)
-* astro
-* cramer-rao
-* level3-filter-muon
-* StartingTrackVeto
-* paraboloid
 
 ### BSM (Tech Lead: Carlos Arguelles)
 * monopole-generator
