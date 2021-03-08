@@ -109,8 +109,8 @@ Pick a descriptive name and then:
 
 Now you are on your branch named mynewbranchname. The name of the branch should be descriptive, unique, and brief. If only you are working on the branch, prefixing it with your GitHub ID is usually a good idea ("nwhitehorn/recofixes" for example).  If you're fixing an existing issue, include the issue number in the branch name as well.
 
-You can go switch back to the master branch (and forth, by changing 'master' to your branch name) like this:
->        git checkout master
+You can go switch back to the main master branch (and forth, by changing 'main' to your branch name) like this:
+>        git checkout main
 
 Once you are on the branch (confirm which you are currently using with ``git branch``), make whatever commits you like. Then push your branch to GitHub:
 >        git push -u origin mynewbranchname
@@ -123,11 +123,11 @@ If you cannot find a code reviewer, or they don't respond, feel free to keep ask
 Once the pull request is approved and merged, please delete the branch (GitHub will provide a button for this).
 
 #### Maintaining a branch
-It may happen that changes are made to the master branch (bug fixes, for example) that you would like in a working branch before merging it back to master.
->        git pull --no-rebase origin master
-Then commit and push as normal (to your branch). This will usually generate a merge commit, but that is beneficial here and GitHub will not reject one on non-master branches.
+It may happen that changes are made to the main master branch (bug fixes, for example) that you would like in a working branch before merging it back to main.
+>        git pull --no-rebase origin main
+Then commit and push as normal (to your branch). This will usually generate a merge commit, but that is beneficial here and GitHub will not reject one on non-main branches.
 
-Note: that if you have to merge master into your working branch more than once or twice, it is usually a sign your branch is too long-lived and should be merged back sooner rather than later.
+Note: that if you have to merge main into your working branch more than once or twice, it is usually a sign your branch is too long-lived and should be merged back sooner rather than later.
 
 ### Using the SVN interface to GitHub
 <details>
@@ -149,7 +149,7 @@ To send your changes back:
 </details>
 
 ## Things to check when reviewing and accepting a PR
-When reviewing a PR to merge into the main line of development (master), please consider:
+When reviewing a PR to merge into the main line of development (main), please consider:
 - Did the author correctly identify themselves in their commit messages (Name and email)
 - Are tests provided for new functionality/bug fixes?
 - Are the documentation updated to match the changes to functionality or interfaces?
