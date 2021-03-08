@@ -155,8 +155,11 @@ When reviewing a PR to merge into the main line of development (main), please co
 - Are the documentation updated to match the changes to functionality or interfaces?
 - Does the code follow our [code style guidelines] (https://github.com/icecube/icecube.github.io/wiki/CodingStandards)
 
-## Git and GitHub gotchas to avoid
+## Git and GitHub tips, pointers and gotchas to avoid
 While we are early in the transition to Git and GitHub, we'll undoubtedly find issues and conflicts that we have not thought of before we started.  We'll continue to update this section as new things come up with guidance on how best to avoid them.  If you're seeing strange behavior, bring it up in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack)
+
+* [How to edit/update an existing PR](https://stackoverflow.com/questions/36168839/how-to-remove-commits-from-a-pull-request/51400593#51400593)
+* ["Stashing" local changes for later](https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning)
 
 ## Help! git lost its mind!
 Feel free to ask in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack) for help. If all else fails, ``rm -rf`` on your repository clone (or move it aside) and a re-clone.  This is not a sign of cowardice, it teaches _git_ who's boss.
