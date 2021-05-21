@@ -70,7 +70,7 @@ If your changes collide with others and the push is rejected, pull (with rebase!
 When developing software in IceCube Combo, please use the following guidelines when committing changes, improvements and bug fixes.  This workflow is also recommended for use in other repositories within IceCube.
 
 Please ensure: 
-1. You're preferring PRs to direct commits.  Commit direct yo main only when you're sure it's appropriate.
+1. You're preferring PRs to direct commits.  Commit direct to main only when you're sure it's appropriate.
 2. You *must* use your real name and real email in commits. Take especial care when using shared login accounts that the author is properly set to be actually you.
 3. Do *not* commit any data files (or files of any kind larger than ~ 100 KB).
 4. Remember to rebase when pulling (GitHub will reject pushes if you don't).
@@ -78,6 +78,41 @@ Please ensure:
 6. Check logs after commit and before pushing: make sure the author information (Name and email) is properly set and that you are about to push what you think you are pushing.
 7. Make sure each commit is a discrete unit, that the metaproject builds after every commit, and that the log message is informative (tell everyone what *and* why you've made this change).
 8. When in doubt, make a branch and submit a PR.
+
+### Backing out a commit
+So you accidentally pushed something directly to main that you meant to commit to a branch and you want to fix this.  The preferred method is to use [`git revert`](https://git-scm.com/docs/git-revert).
+
+First you'll need the git revision ID of the commit you want to back out, via [`git log`](https://git-scm.com/docs/git-log) or GitHub, etc...
+>        commit 1058b325c63b54f6e89a0398cb2075a8e73f989e (HEAD -> main, origin/main, origin/HEAD)
+>        Author: Alex Olivas <aolivas@umd.edu>
+>        Date:   Fri May 21 09:29:33 2021 -0600
+>        
+>            committing breakage intentionally to illustrate how git revert works.
+
+In the example above the revision ID is `1058b325c63b54f6e89a0398cb2075a8e73f989e`.  This automatically creates a commit and, by default on the command line, allows you to edit the commit message.  Leave the original message intact (for clarity), but be sure to add your reason for reverting this commit.
+
+>        $ git revert 1058b325c63b54f6e89a0398cb2075a8e73f989e
+>        [main 0a0c026] I meant to commit this to a branch and not main.  Oops.
+>         1 file changed, 24 insertions(+)
+
+Finally don't forget to push upstream:
+
+>        $ git push
+>       Enumerating objects: 9, done.
+>       Counting objects: 100% (9/9), done.
+>       Delta compression using up to 8 threads
+>       Compressing objects: 100% (5/5), done.
+>       Writing objects: 100% (5/5), 1013 bytes | 1013.00 KiB/s, done.
+>       Total 5 (delta 4), reused 0 (delta 0)
+>       remote: Resolving deltas: 100% (4/4), completed with 4 local objects.
+>       To github.com:icecube/cicada.git
+>          1058b32..0a0c026  main -> main
+
+
+
+
+
+
 
 ### Developing in GitHub - Using Branches and PRs
 
