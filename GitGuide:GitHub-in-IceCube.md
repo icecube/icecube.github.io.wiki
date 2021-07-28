@@ -157,6 +157,9 @@ If you cannot find a code reviewer, or they don't respond, feel free to keep ask
 
 Once the pull request is approved and merged, please delete the branch (GitHub will provide a button for this).
 
+### Issues vs. Pull Requests
+There's no need to generate an issue, which links to a pull request (PR), when a standalone pull PR is sufficient.  When the information would be truly redundant prefer a PR in isolation.
+
 #### Maintaining a branch
 It may happen that changes are made to the main master branch (bug fixes, for example) that you would like in a working branch before merging it back to main.
 >        git pull --no-rebase origin main
