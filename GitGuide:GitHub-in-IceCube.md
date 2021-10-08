@@ -1,9 +1,9 @@
 # GitHub in IceCube
-[Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older [Subversion system](https://code.icecube.wisc.edu/projects/icecube) to Git based workflows for IceCube software development over the past few years.  As of early 2021, development of Icetray, via the [Combo repository](https://github.com/icecube/icetray) is moving to Github.
+[Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older [Subversion system](https://code.icecube.wisc.edu/projects/icecube) to Git based workflows for IceCube software development over the past few years.  As of early 2021, development of Icetray, via the [IceTray  repository](https://github.com/icecube/icetray) is moving to Github.
 
 In order to see IceCube private repositories on Github, clone software, make and commit changes, a GitHub account, as well as membership in the right Github organizations is required. This page will help you get your account established, and guide you through starting with with GitHub.  
 
-**Note**:  even for GitHub experts, this page lays out account setup requirements and development workflow guidelines.  
+**Note**:  even for GitHub experts, this page lays out account setup requirements and development workflow guidelines.  Please take a careful look.
 
 **Status**:  As of Feb 2021, this transition is complete for icecube/icetray, and primary development of combo is now in GitHub.  If you have any questions, ask the group in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack).
 
@@ -70,7 +70,7 @@ If your changes collide with others and the push is rejected, pull (with rebase!
 When developing software in IceCube Combo, please use the following guidelines when committing changes, improvements and bug fixes.  This workflow is also recommended for use in other repositories within IceCube.
 
 Please ensure: 
-1. You're preferring PRs to direct commits.  Commit direct to main only when you're sure it's appropriate.
+1. We're preferring PRs to direct commits.  Commit direct to main only when you're sure it's appropriate.
 2. You *must* use your real name and real email in commits. Take especial care when using shared login accounts that the author is properly set to be actually you.
 3. Do *not* commit any data files (or files of any kind larger than ~ 100 KB).
 4. Remember to rebase when pulling (GitHub will reject pushes if you don't).
@@ -110,13 +110,9 @@ Finally don't forget to push upstream:
 
 
 
+## Developing in GitHub - Using Branches and Pull Requests (PRs)
 
-
-
-
-### Developing in GitHub - Using Branches and PRs
-
-#### When you should make a branch
+### When you should make a branch
 You should do your work in a branch, and later request review, if any of the following are true:
 
 - You expect the work in the branch to take a while to complete (days) and may want history of your changes during your work in progress
@@ -125,24 +121,24 @@ You should do your work in a branch, and later request review, if any of the fol
 - The change is "big" (touching multiple projects, a bunch of files, etc.)
 - You would like input from another member of the collaboration before committing and merging with main development branch.
 
-If you are not sure if what you are doing should be in a branch or reviewed, err on the side of caution and put it in a branch and ask for review.
+If you are not sure if what you are doing should be in a branch or reviewed, err on the side of caution and put it in a branch and ask for review.  Simple, small PRs are easily reviewed and merged into main.
 
-#### When you should not make a branch
+### When you should not make a branch
 Branches are not recommended if any of the following are true:
 - What you are doing is trivial and will not change behavior that anyone else may be relying upon (fixing typos, small and quick bug fixes)
 - You do not intend to merge what you are doing into the main branch soon (within weeks)
 
-#### Branch development guidelines
+### Branch development guidelines
 When working with branches in development, be sure to:
 - Keep them short lived.  We really **do not want** long-lived branches that are used to generate analysis results. They are bad for the collaboration, since they result in duplicated software.  Additionally, they will complicate your life, since the longer they live outside of the main thrust of development, the more work merging requires. Try to divide what you are working on into smaller pieces (each piece in a branch or not, as above) so you don't drift away from the rest of the collaboration.  If you have immediate processing needs, request a bugfix release from the software development team (#software).
 - Keep them a small as they can be.  Try to break large changes up into several branches and PRs to keep the review and acceptances of these changes tractable.  
 - Be sure to update the documentation and tests to match your changes/additions.
 
-#### How to make a branch
+### How to make a branch
 Pick a descriptive name and then:
 >        git checkout -b mynewbranchname
 
-Now you are on your branch named mynewbranchname. The name of the branch should be descriptive, unique, and brief. If only you are working on the branch, prefixing it with your GitHub ID is usually a good idea ("nwhitehorn/recofixes" for example).  If you're fixing an existing issue, include the issue number in the branch name as well.
+Now you are on your branch named mynewbranchname. (Note: 'git branch' will confirm what branch you're on.)  The name of the branch should be descriptive, unique, and brief. If only you are working on the branch, prefixing it with your GitHub ID is usually a good idea ("nwhitehorn/recofixes" for example).  If you're fixing an existing issue, include the issue number in the branch name as well.
 
 You can go switch back to the main master branch (and forth, by changing 'main' to your branch name) like this:
 >        git checkout main
@@ -150,24 +146,42 @@ You can go switch back to the main master branch (and forth, by changing 'main' 
 Once you are on the branch (confirm which you are currently using with ``git branch``), make whatever commits you like. Then push your branch to GitHub:
 >        git push -u origin mynewbranchname
 
-#### Making a Pull Request
+### Making a Pull Request
 When you push to a branch, GitHub will send a message to your terminal with a link to make a "pull request". Once your work on the branch is complete (whatever you were trying to do is done and tested), click the link. (You can also initiate the pull request through the GitHub web interface). This will file a request for code review. Ask someone (for example in #software on Slack) to review the changes for you, update the change in response to their reviews, and, once they approve, press the "Squash and Merge" button.
 
-If you cannot find a code reviewer, or they don't respond, feel free to keep asking. It is possible to approve your own branch merges, but please avoid doing this. Making the change small, readable, and well-described (especially including the rationale for the change), will improve the quality and speed of your review markedly.
+If you cannot find a code reviewer, or they don't respond, feel free to keep asking. It is possible to approve your own branch merges, but please avoid doing this. Making the change small, readable, and well-described (especially including the rationale for the change), will improve the quality and speed of your review markedly.  Feel free to bring this up in #software on Slack if you're feeling your PR is being ignored.
 
 Once the pull request is approved and merged, please delete the branch (GitHub will provide a button for this).
 
 ### Issues vs. Pull Requests
 There's no need to generate an issue, which links to a pull request (PR), when a standalone pull PR is sufficient.  When the information would be truly redundant prefer a PR in isolation.
 
-#### Maintaining a branch
+### Maintaining a short-lived branch
 It may happen that changes are made to the main master branch (bug fixes, for example) that you would like in a working branch before merging it back to main.
 >        git pull --no-rebase origin main
 Then commit and push as normal (to your branch). This will usually generate a merge commit, but that is beneficial here and GitHub will not reject one on non-main branches.
 
-Note: that if you have to merge main into your working branch more than once or twice, it is usually a sign your branch is too long-lived and should be merged back sooner rather than later.
+**Note**: that if you have to merge main into your working branch more than once or twice, it is usually a sign your branch is too long-lived and should be merged back sooner rather than later.  It's also worth noting that if there are many merge-commits, it makes it nearly impossible to review a PR due to the merge-commits.  See the **next** section for an alternative solution.
 
-### Using the SVN interface to GitHub
+### Dealing with merge conflicts with a branch
+Sure, we've all been there, you're development branch:
+* lived longer than you expected and now main is far ahead of it
+* many people contributed to it, and you're worried a 'rebase' will mess with history of others and potentially cause problems
+
+Git has some tools to help advance your changes to the latest version of main to prepare a PR, and this 'rebase' generally works well for isolated, private branches.  A good comparison and discussion of Merging and Rebasing can [can be found online ](https://www.atlassian.com/git/tutorials/merging-vs-rebasing). (Another [here](https://hackernoon.com/git-merge-vs-rebase-whats-the-diff-76413c117333) ) 
+
+But a safer way to advance your work to prepare for a PR is available.  Say you've been working on a "super_feature" branch for weeks/months and it's fallen quite out of agreement with main, and many people have cloned this branch and potentially contributed.   A merge commit would overwhelm the changes you're making, but a rebase could be a problem for the shared history among the developers.  Instead, you can make a new branch, rebase THAT, then make a PR.  
+
+>       git checkout main; git pull             # make sure local main is up to date
+>       git checkout super_feature              # change to my out of date dev branch
+>       git checkout -b super_feature_pr        # make a new bracnch from this one
+>       git rebase main                         # rebase to main, could be --interactive if needed 
+>       git push origin super_feature_pr        # Push this new branch to GitHub
+
+Now you can make a clean Pull Request on this new branch (**super_feature_pr**).  Once the PR is accepted, you should also delete the
+original super_feature branch, since this won't happen automatically as part of the PR closing process.
+
+## Using the SVN interface to GitHub
 <details>
    <summary>Read more about using the Subversion interface</summary>
 GitHub supports many operations through SVN, as well. Their SVN support has a significant number of limitations, however:
