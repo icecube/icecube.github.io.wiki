@@ -156,6 +156,15 @@ Once the pull request is approved and merged, please delete the branch (GitHub w
 ### Issues vs. Pull Requests
 There's no need to generate an issue, which links to a pull request (PR), when a standalone pull PR is sufficient.  When the information would be truly redundant prefer a PR in isolation.
 
+### Pull Request - Best Practices
+When putting your pull request together, a few best practices can help reviewers more quickly evaluate your PR and move it through to merging more quickly.  When putting together your PR, please try to:
+* Separate cleanups from new functionality:  As part of developing new functionality, you also cleanup/improve other code.  This is normal and expected, but can complicate the review of new functionality.  In these cases, make 2 separate PRs, one with the code cleanups and another with the new functionality added.
+* Be sure to include new or updated tests that highlight the changes being made in the PR, and highlight these in the text of your PR.  These can really help highlight the importance of the change you're proposing.  
+* Be sure to tag critical reviewers in your PR text.  GitHub will use our CODEOWNERS file to highlight all contributors that have any overlap with any files changed.  For things like an interface change, this can be SEVERAL people across many projects, many of which have very minor updates.  By explicitly calling out the few people who's review is critical in our PR text, it makes it easier to see who's review we need to get before closing a PR.  If you're unsure, please feel free to ask in #software on Slack.
+* If you're finding your PR isn't moving, please feel free to bring it up in #software.  We'd hope to get PRs moved quickly (through review, updates to merging within 1-2 weeks), but often other priorities come up.  A gentle reminder from the PR author can help get it unstuck.
+
+An example PR for reference can be found here:  TBD
+
 ### Maintaining a short-lived branch
 It may happen that changes are made to the main master branch (bug fixes, for example) that you would like in a working branch before merging it back to main.
 >        git pull --no-rebase origin main
