@@ -1,7 +1,7 @@
 # GitHub in IceCube
 [Git](https://git-scm.com/docs/user-manual) and [GitHub](https://docs.github.com/en) together form a powerful software version control system.  In IceCube, we've been slowly moving from the older [Subversion system](https://code.icecube.wisc.edu/projects/icecube) to Git based workflows for IceCube software development over the past few years.  As of early 2021, development of Icetray, via the [IceTray  repository](https://github.com/icecube/icetray) is moving to Github.
 
-In order to see IceCube private repositories on Github, clone software, make and commit changes, a GitHub account, as well as membership in the right Github organizations is required. This page will help you get your account established, and guide you through starting with with GitHub.  
+In order to see IceCube private repositories on Github, clone software, make and commit changes, a GitHub account, as well as membership in the right Github organizations is required. This page will help you get your account established, and guide you through starting with GitHub.  
 
 **Note**:  even for GitHub experts, this page lays out account setup requirements and development workflow guidelines.  Please take a careful look.
 
@@ -131,7 +131,7 @@ Branches are not recommended if any of the following are true:
 ### Branch development guidelines
 When working with branches in development, be sure to:
 - Keep them short lived.  We really **do not want** long-lived branches that are used to generate analysis results. They are bad for the collaboration, since they result in duplicated software.  Additionally, they will complicate your life, since the longer they live outside of the main thrust of development, the more work merging requires. Try to divide what you are working on into smaller pieces (each piece in a branch or not, as above) so you don't drift away from the rest of the collaboration.  If you have immediate processing needs, request a bugfix release from the software development team (#software).
-- Keep them a small as they can be.  Try to break large changes up into several branches and PRs to keep the review and acceptances of these changes tractable.  
+- Keep them as small as they can be.  Try to break large changes up into several branches and PRs to keep the review and acceptances of these changes tractable.  
 - Be sure to update the documentation and tests to match your changes/additions.
 
 ### How to make a branch
