@@ -5,7 +5,7 @@ In order to see IceCube private repositories on Github, clone software, make and
 
 **Note**:  even for GitHub experts, this page lays out account setup requirements and development workflow guidelines.  Please take a careful look.
 
-**Status**:  As of Feb 2021, this transition is complete for icecube/icetray, and primary development of combo is now in GitHub.  If you have any questions, ask the group in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack).
+**Status**:  As of Feb 2021, this transition is complete for icecube/icetray, and primary development of IceTray is now in GitHub.  If you have any questions, ask the group in #software on [Slack](https://wiki.icecube.wisc.edu/index.php/Join_us_on_Slack).
 
 ## About GitHub in IceCube
 IceCube has several active organizations on GitHub.  Two in particular are most active:
@@ -50,7 +50,7 @@ We have a few requirements that users need to be aware of **before** committing 
 
 **Congratulations!** You're now ready to join IceCube organizations (see above) and checkout, develop and/or commit code.
 
-### Checking out Combo
+### Checking out IceTray
 * To initially check out the repository:
 >         git clone https://user@github.com/icecube/icetray.git
 
@@ -66,8 +66,8 @@ To push (send to GitHub) your changes (NOTE: please see comments below about usi
 
 If your changes collide with others and the push is rejected, pull (with rebase!) and then push again. For those new to git, there are two pieces here: commit and push. Commit stores the changes with a log message, but *does not* yet upload them to the central repository -- only **push** does that. If someone else pushes changes between the last time you pulled and your push, your push may be rejected since you can no longer just make the server's state match yours. A *rebase* takes your changes since you last pulled and reapplies ("rebases") them on top of the current state of the remote repository.
 
-## IceCube Combo Development Rules and Guidelines
-When developing software in IceCube Combo, please use the following guidelines when committing changes, improvements and bug fixes.  This workflow is also recommended for use in other repositories within IceCube.
+## IceCube IceTray Development Rules and Guidelines
+When developing software in IceTray, please use the following guidelines when committing changes, improvements and bug fixes.  This workflow is also recommended for use in other repositories within IceCube.
 
 Please ensure: 
 1. We're preferring PRs to direct commits.  Commit direct to main only when you're sure it's appropriate.
