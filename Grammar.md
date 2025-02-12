@@ -173,7 +173,7 @@ Then commit and push as normal (to your branch). This will usually generate a me
 **Note**: that if you have to merge main into your working branch more than once or twice, it is usually a sign your branch is too long-lived and should be merged back sooner rather than later.  It's also worth noting that if there are many merge-commits, it makes it nearly impossible to review a PR due to the merge-commits.  See the **next** section for an alternative solution.
 
 ### Dealing with merge conflicts with a branch
-Sure, we've all been there, you're development branch:
+Sure, we've all been there, your development branch:
 * lived longer than you expected and now main is far ahead of it
 * many people contributed to it, and you're worried a 'rebase' will mess with history of others and potentially cause problems
 
